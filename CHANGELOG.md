@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.0.3 · 2026-12-28
+
+- **Los permisos de la mesa ya no se pueden saltar.** El Desbarajuste, el Ruido, el reloj y los retos solo los cambia quien dirige. El ¡PIUUUM! sigue siendo de toda la mesa.
+
 ## 1.0.2 · 2026-11-08
 - PDF y diarios: fuera las notas de producción que se habían colado en el texto (referencias al vídeo de cosplays, indicaciones de dirección artística, «No escribir ME-NT 01…», «Última instrucción de producción»). Erratas corregidas («atascada»).
 - PDF: episodios numerados del 1 al 12 de corrido (el índice saltaba a 17 y 19), número de episodio en todas las cabeceras, fila de las fichas con su página, pies y números en una tipografía legible (el «41» se leía «47»), contraportada con el texto legal completo y Banco de retos en orden de lectura.

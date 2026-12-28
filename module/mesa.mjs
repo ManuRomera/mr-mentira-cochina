@@ -90,7 +90,8 @@ export function escucharSocket() {
   game.socket.on(SOCKET, ({ op, datos } = {}, de) => {
     const quien = game.users.get(de) ?? null;
     if (op === "estado") {
-      if (game.users.activeGM?.isSelf) game.settings.set(ID, "estado", { ...estado(), ...sanear(datos) });
+      // El estado solo lo cambia quien dirige (los botones de los jugadores no lo tocan).
+      if (quien?.isGM && game.users.activeGM?.isSelf) game.settings.set(ID, "estado", { ...estado(), ...sanear(datos) });
       return;
     }
     RECEPTORES[op]?.(datos, quien);
